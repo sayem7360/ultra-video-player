@@ -18,6 +18,7 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.MediaItem
 import androidx.media3.effect.ScaleAndRotateTransformation
 import androidx.media3.transformer.*
+import androidx.media3.transformer.Composition
 import kotlinx.coroutines.delay
 import java.io.File
 
